@@ -1,4 +1,4 @@
-# OmniServo: Precision Multi-Directional Servo Control System
+# OmniServo: Precision Multi-Directional Servo Control System 
 
 ##  Description
 An advanced embedded actuator control system designed to drive servo motors with high precision across multiple axes. By leveraging hardware-generated Pulse Width Modulation (PWM), this project achieves smooth, jitter-free angular positioning, making it a foundational building block for complex robotic and automated systems.
